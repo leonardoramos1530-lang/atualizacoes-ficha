@@ -1,0 +1,32 @@
+﻿TABULEIRO 6.7 BETA: COMO ENTRAR NA MESA
+
+1. Se isto veio num arquivo .zip, clique nele com o botão direito e escolha "Extrair tudo".
+2. Abra JOGAR. Nada é instalado.
+   Se o Windows mostrar um aviso azul, clique em "Mais informações" e em "Executar assim mesmo".
+3. No alto da tela, clique no botão Online (o desenho de duas pessoas).
+4. Em "Entrar numa mesa", escreva o seu nome e o código que o Mestre mandou. Clique em Entrar.
+
+Você move as peças que o Mestre der a você e, se ele deixar, põe peças, tokens e imagens do seu PC.
+Elas têm o aro da sua cor. Para sair, use o botão "Sair da mesa", no alto.
+
+JÁ TINHA A 6.6?
+Nem precisa desta pasta: abra a 6.6, clique em "Atualizar agora" e abra JOGAR de novo.
+
+JÁ TINHA A 6.5 OU MAIS ANTIGA?
+Use esta pasta no lugar da antiga. Para levar as suas mesas e a sua biblioteca, copie a pasta "dados"
+da versão antiga para dentro desta, ao lado de JOGAR.
+
+O JOGO ESTÁ LENTO?
+F9 deixa mais leve. F10 deixa mais bonito. Vale só no seu PC.
+Há mais opções na engrenagem, em Gráficos. O "modo econômico" é o melhor para PC antigo ou com 4 GB de memória.
+
+NÃO ENTROU?
+O Mestre precisa estar com a mesa aberta, e os dois precisam da mesma versão (6.7 BETA).
+Confira o código e a internet.
+
+PARA TIRAR DO PC
+Apague esta pasta. Os modelos e mapas do Mestre ficam só na memória e somem quando você sai da mesa.
+
+O programa usa a Godot Engine (godotengine.org), de licença livre MIT.
+Copyright (c) 2014-present Godot Engine contributors. Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+Os termos completos estão em godotengine.org/license.
